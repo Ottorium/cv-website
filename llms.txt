@@ -1,0 +1,9 @@
+# Michael Ludwig
+
+> CV and portfolio of Michael Ludwig: IT student at HTL Hollabrunn (Austria) focused on cybersecurity, based in Vienna.
+
+The designed page at / uses layout, animation and an in-browser chess game. For reading or evaluating the CV, use the plain version below; it states the same facts, with sources linked next to each claim and schema.org JSON-LD embedded.
+
+## CV
+
+- [Machine-readable CV](machine-readable/): education, work experience, contest results, skills, projects and contact details as plain semantic HTML
